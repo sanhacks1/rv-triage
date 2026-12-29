@@ -5,4 +5,4 @@ merge_protections:
     if:
       - base = main
     success_conditions:
-      - "-draft"
+      - label = go
